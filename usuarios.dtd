@@ -1,0 +1,5 @@
+<!ELEMENT usuarios (usuario*)>
+<!ELEMENT usuario (password, victorias)>
+<!ATTLIST usuario nombre ID #REQUIRED>
+<!ELEMENT password (#PCDATA)>
+<!ELEMENT victorias (#PCDATA)>
