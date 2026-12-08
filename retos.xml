@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE retos SYSTEM "retos.dtd">
+<retos>
+    <reto id="R1">
+        <objetivo>432</objetivo>
+        <numeros>
+            <numero>50</numero>
+            <numero>25</numero>
+            <numero>8</numero>
+            <numero>7</numero>
+            <numero>3</numero>
+            <numero>2</numero>
+        </numeros>
+    </reto>
+    <reto id="R2">
+        <objetivo>765</objetivo>
+        <numeros>
+            <numero>100</numero>
+            <numero>75</numero>
+            <numero>9</numero>
+            <numero>6</numero>
+            <numero>4</numero>
+            <numero>1</numero>
+        </numeros>
+    </reto>
+    <reto id="R3">
+        <objetivo>588</objetivo>
+        <numeros>
+            <numero>75</numero>
+            <numero>50</numero>
+            <numero>10</numero>
+            <numero>8</numero>
+            <numero>5</numero>
+            <numero>3</numero>
+        </numeros>
+    </reto>
+    <reto id="R4">
+        <objetivo>914</objetivo>
+        <numeros>
+            <numero>100</numero>
+            <numero>25</numero>
+            <numero>9</numero>
+            <numero>7</numero>
+            <numero>4</numero>
+            <numero>2</numero>
+        </numeros>
+    </reto>
+    <reto id="R5">
+        <objetivo>347</objetivo>
+        <numeros>
+            <numero>50</numero>
+            <numero>10</numero>
+            <numero>7</numero>
+            <numero>6</numero>
+            <numero>4</numero>
+            <numero>3</numero>
+        </numeros>
+    </reto>
+</retos>
