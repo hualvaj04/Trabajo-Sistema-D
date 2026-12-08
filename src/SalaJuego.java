@@ -291,7 +291,6 @@ public class SalaJuego implements Runnable {
     private static synchronized int siguienteContador() {
         return SalaJuego.contador++;
     }
-
     public synchronized void desconectarTodos() {
         List<AtenderCliente> copia = new ArrayList<>(this.jugadores);
         this.jugadores.clear();
