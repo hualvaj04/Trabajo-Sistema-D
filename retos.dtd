@@ -3,4 +3,4 @@
 <!ATTLIST reto id ID #REQUIRED>
 <!ELEMENT objetivo (#PCDATA)>
 <!ELEMENT numeros (numero, numero, numero, numero, numero, numero)>
-<!ELEMENT numero (#PCDATA) >
+<!ELEMENT numero (#PCDATA)>
