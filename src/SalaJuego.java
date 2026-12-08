@@ -12,7 +12,7 @@ public class SalaJuego implements Runnable {
 
     private static final int MAX_JUGADORES = 2;
     private static final int TOTAL_RONDAS = 3;
-    private static final long DURACION_RONDA_MS = 45000;
+    private static final long DURACION_RONDA_MS = 120000;
 
     private final Servidor servidor;
     private final List<AtenderCliente> jugadores;
